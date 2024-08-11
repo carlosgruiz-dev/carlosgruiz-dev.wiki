@@ -3,7 +3,7 @@ Welcome to the carlosgruiz-dev wiki!
 
 ---
 
-## Coding activity
+## my coding activity
 
 <table>
 <thead>
