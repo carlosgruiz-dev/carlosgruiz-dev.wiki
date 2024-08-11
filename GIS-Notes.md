@@ -1,4 +1,4 @@
-### Install ArcGIS API for Python using `conda`
+## Install ArcGIS API for Python using `conda`
 
 [documentation](https://developers.arcgis.com/python/guide/anaconda/)
 
