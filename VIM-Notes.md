@@ -21,7 +21,6 @@ nnoremap <F3> :set hlsearch!<CR>
 
 [source](https://stackoverflow.com/a/657457)
 
-
 ## Config Files
 
 - global vimrc: `:echo $VIM` 
